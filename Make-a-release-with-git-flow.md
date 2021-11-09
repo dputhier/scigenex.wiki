@@ -26,7 +26,7 @@ git pull
 4. Generate the html vignette  
      Go to the folder related to the branch html_doc.  
      Open the docs/index.Rmd in Rstudio (from the related container).  
-     Generate the documentation clicking on the knit button. (Don't forget to modify the path for setwd())
+     Generate the documentation clicking on the knit button. (Don't forget to modify the path for setwd())  
      Check if the vignette is correct.
 
 5. Add modification to the changelog.md  
